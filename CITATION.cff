@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "x12edi-go: Zero-Dependency Go ANSI ASC X12 Freight EDI Validator"
+message: "If you use x12edi-go in freight TMS, brokerage, or EDI pipelines, please cite Strong Tower Consulting, LLC."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: "MIT"
+url: "https://strongtoweronline.com/calculators/edi-204-214-210-validator"
+repository-code: "https://github.com/stjmelliott/x12edi-go"
+abstract: "Zero-dependency Go library for parsing and validating ANSI ASC X12 freight transportation transactions (204 Load Tender, 990 Tender Response, 214 Shipment Status, 210 Freight Invoice, 997 Functional Acknowledgment, and 322 Intermodal Terminal Activity)."
+keywords:
+  - "golang"
+  - "edi"
+  - "x12"
+  - "freight"
+  - "trucking"
+  - "tms"
+  - "strong-tower-consulting"
